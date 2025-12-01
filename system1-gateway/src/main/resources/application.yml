@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+system2:
+  base-url: http://localhost:8082
+
+logging:
+  level:
+    org.springframework.web: DEBUG
+    com.bank.poc.gateway: DEBUG
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: DEBUG
